@@ -5,6 +5,7 @@ This is a TypeScript edge service template built with Fastify. There are no fron
 - Reusable edge-service template for Slack adapters, MCP servers, webhook receivers, and similar integration-facing services
 - This template must remain usable as a standalone repo. Do not rely on sibling repos, workspace-level skills, or cross-repo local documentation for required setup or usage guidance
 - Node 24 is pinned in `.nvmrc`; run `nvm use` from the repo root if the shell is on the wrong version
+- Branches, pull requests and commit messages: `CONTRIBUTING.md`. `main` is the only long-lived branch
 - Commit workflow: `.claude/instructions/commit_workflow.md`
 - Dependabot PR merging: `.claude/instructions/dependabot_workflow.md`
 - CI/CD setup: `.claude/instructions/ci_cd.md`
@@ -54,5 +55,5 @@ This is a TypeScript edge service template built with Fastify. There are no fron
 
 - Use `npm run precommit` when you are done with all changes and fix any pending issues
 - Prettier handles formatting (run `npm run format`)
-- ESLint 9 flat config with `typescript-eslint` (run `npm run lint`)
+- ESLint flat config with `typescript-eslint` (run `npm run lint`)
 - CI checks `format:check` and `lint`
